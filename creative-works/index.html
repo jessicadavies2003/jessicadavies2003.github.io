@@ -35,14 +35,21 @@
                 <img class="coverImg" src="../media/creative-works-img.png">
                 <h2>Creative Writing</h2>
             </div>
+            <div class="creative" id="voicingBox">
+                <img class="coverImg" src="../media/voice-acting-img.png">
+                <h2>Voice Acting</h2>
+            </div>
         </div>
 
         <script>
             document.getElementById('artworkBox').addEventListener("click", () => {
-                window.location.href = "\artwork\\";
+                window.location.href = "/creative-works/artwork/";
             });
             document.getElementById('writingBox').addEventListener("click", () => {
-                window.location.href = "\creative-writing\\";
+                window.location.href = "/creative-works/creative-writing/";
+            });
+            document.getElementById('voicingBox').addEventListener("click", () => {
+                window.location.href = "/creative-works/voice-acting/";
             });
         </script>
 	</body>
